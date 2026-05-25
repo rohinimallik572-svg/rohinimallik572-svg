@@ -1,21 +1,20 @@
-# Hi, I'm Rohini 👋
-
-🎓 MS Business Intelligence & Analytics @ Stevens Institute of Technology (GPA: 3.97)
-💼 Ex-Gen AI Engineer @ NatWest Group | 2.5 years in production AI systems
-📍 Hoboken, NJ | Open to Gen AI / LLM Internships — Summer 2026
-📫 rohinimallik2001@gmail.com | [LinkedIn](YOUR-LINKEDIN-URL)
+Hi, I'm Rohini 👋
+I spent the last few years at "NatWest Group" one of Europe's largest banks, serving over 20 million customers and recently making headlines as the first UK bank to partner with OpenAI. Working there as a Business Analyst, I got deep into data analysis, reporting, and process optimization and realized pretty quickly that turning messy, complex data into something that actually drives decisions is what I love doing most.
+ 
+Now I'm at Stevens Institute of Technology, finishing my MS in Business Intelligence & Analytics, going deeper into the tools and frameworks that make data genuinely useful for business. I'm someone who bridges the gap between numbers and narrative, and I'm actively looking to bring that into a dedicated analytics role where the work actually moves the needle.
+ 
+Always curious, always connecting dots and always up for talking data
+rohinimallik2001@gmail.com | [LinkedIn](YOUR-LINKEDIN-URL)
 
 ---
 
 ## 🤖 What I Build
 
-I build **LLM-powered applications** — RAG pipelines, multi-agent systems,
-and end-to-end AI workflows that solve real problems.
-
-- 🔍 RAG Systems — LangChain, FAISS, vector search, semantic retrieval
-- 🤖 Multi-Agent Workflows — task routing, classification, response generation  
-- 📊 Data Pipelines — Python, PySpark, SQL, Azure Databricks
-- 📈 ML Models — forecasting, A/B testing, model evaluation
+Data Pipelines — Fivetran + Python ingestion, DBT transformations, Snowflake warehousing
+BI Dashboards — Power BI (DAX) and Tableau dashboards with drill-downs for non-technical stakeholders
+Workflow Automation — Python multi-agent systems + Power Automate to cut manual processing time
+Consumer & Demand Intelligence — GA4, Amazon API, R statistical analysis, SAS A/B testing, trend detection
+Domain Focus — Financial Services (Regulatory, Transaction Banking), Healthcare Analytics
 
 ---
 
